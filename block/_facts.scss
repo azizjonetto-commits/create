@@ -1,0 +1,21 @@
+.facts {
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  gap: 48px;
+
+  &_img {
+    width: 148px;
+  }
+  &_title {
+    font-family: "Ubuntu";
+    font-weight: 700;
+    font-size: 46px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #1e212c;
+    margin: 60px auto;
+    margin-left: 450px;
+  }
+}

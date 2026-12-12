@@ -1,0 +1,22 @@
+.we {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 42px;
+  margin-top: 120px;
+
+  &_title {
+    font-family: "Ubuntu";
+    font-weight: 700;
+    font-size: 46px;
+    color: #1e212c;
+  }
+  &_text {
+    font-family: "Ubuntu";
+    font-weight: 400;
+    font-size: 18px;
+    text-align: center;
+    color: #787a80;
+  }
+}

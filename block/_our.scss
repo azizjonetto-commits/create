@@ -1,0 +1,119 @@
+.our {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 60px;
+  margin-top: 180px;
+  background: #ffffff;
+  box-shadow:
+    0px 80px 80px -20px rgba(154, 156, 165, 0.08),
+    0px 30px 24px -10px rgba(154, 156, 165, 0.05),
+    0px 12px 10px -6px rgba(154, 156, 165, 0.04),
+    0px 4px 4px -4px rgba(30, 33, 44, 0.03);
+  border-radius: 4px;
+  padding: 48px;
+  z-index: 2;
+  &_title {
+    font-family: "Ubuntu";
+    font-weight: 700;
+    font-size: 46px;
+    color: #1e212c;
+  }
+  &_text {
+    font-family: "Ubuntu";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    color: #787a80;
+  }
+  &_div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+  }
+  &_card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+
+    &-title {
+      font-family: "Ubuntu";
+      font-weight: 700;
+      font-size: 20px;
+      color: #1e212c;
+    }
+    &-text {
+      width: 285px;
+      font-family: "Ubuntu";
+      font-weight: 400;
+      font-size: 16px;
+      color: #787a80;
+      text-align: center;
+    }
+  }
+  &_hr {
+    width: 188px;
+    height: 0px;
+    transform: rotate(90deg);
+  }
+  &_div2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 32px;
+    margin-top: 168px;
+  }
+  &_div3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+  }
+  &_name {
+    width: 260px;
+    height: 44px;
+    background: #f4f5f7;
+    border: 1px solid #d7dadd;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    padding-left: 16px;
+
+    &-text {
+      font-family: "Ubuntu";
+      font-weight: 400;
+      font-size: 14px;
+      color: #9a9ca5;
+    }
+  }
+  &_btn {
+    display: flex;
+    align-items: center;
+    padding: 0px 32px;
+    gap: 10px;
+    width: 104px;
+    height: 44px;
+    background: #ff5a30;
+    border-radius: 4px;
+    border: none;
+    font-family: "Ubuntu";
+    font-weight: 700;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: #ffffff;
+  }
+}
+
+.message {
+  width: 414px;
+}

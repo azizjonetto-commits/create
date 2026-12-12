@@ -1,0 +1,36 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 45px;
+
+  &_list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin-right: 150px;
+  }
+  &_item {
+    font-family: "Ubuntu";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    align-items: center;
+    color: #424551;
+  }
+  &_div {
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    gap: 12px;
+
+    &--item {
+      font-family: "Ubuntu";
+      font-style: normal;
+      font-weight: 400;
+      font-size: 18px;
+      color: #1e212c;
+    }
+  }
+}

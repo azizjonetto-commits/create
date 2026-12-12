@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Ubuntu";
+}
+
+a {
+  text-decoration: none;
+}
+
+ul,
+li {
+  list-style: none;
+}
+
+.wrapper {
+  width: 1500px;
+  padding: 40px 30px;
+  margin: auto;
+}
+
+body {
+  border-color: aliceblue;
+}
+
+.orange
+{
+  color: #FF5A30;
+}

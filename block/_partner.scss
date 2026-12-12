@@ -1,0 +1,53 @@
+.partner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 70px;
+  background-color: #f4f5f6;
+  padding: 80px;
+  margin-top: 120px;
+
+  &_title {
+    font-family: "Ubuntu";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 46px;
+    color: #1e212c;
+  }
+  &_navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 102px;
+  }
+  &_saying {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 135px;
+
+    &-left {
+      display: flex;
+      align-items: start;
+      justify-content: start;
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    &--title {
+      font-family: "Ubuntu";
+      font-weight: 700;
+      font-size: 46px;
+      color: #1e212c;
+    }
+    &--text {
+      width: 600px;
+      height: 78px;
+      font-family: "Ubuntu";
+      font-weight: 400;
+      font-size: 16px;
+      color: #424551;
+    }
+  }
+}
